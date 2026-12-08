@@ -17,6 +17,7 @@
 <a href="https://github.com/pt-everypony"><em><sub>everypony</sub></em></a>ㅤ
 <a href="https://github.com/piddlesjet"><em><sub>piddles</sub></em></a>ㅤ
 <a href="https://github.com/marvelous-pt"><em><sub>marvelous</sub></em></a>ㅤ
+<a href="https://github.com/PIERCE-THE-PONY"><em><sub>pierce</sub></em>
 </p>
 
 <p>
@@ -24,7 +25,7 @@
 <a href="https://github.com/infinitesources"><em><sub>𑣲 salmon</sub></em></a>ㅤ
 <a href="https://github.com/slpyJJ"><em><sub>𑣲 jj</sub></em></a>ㅤ
 <a href="https://github.com/NikaMokochi"><em><sub>𑣲 nika</sub></em></a>ㅤ
-<a href="https://github.com/ANTlHERO"><em><sub>𑣲 tams</sub></em>
+<a href="https://github.com/fleshsomnia"><em><sub>𑣲 sirgil</sub></em>
 </p>
 
 <p>
@@ -34,7 +35,7 @@
 <a href="https://github.com/Ra1ndt"><em><sub>rain 𖹭</sub></em></a>ㅤ
 <a href="https://github.com/newestalbum"><em><sub>jules 𖹭</sub></em></a>ㅤ
 <a href="https://github.com/EternalFates"><em><sub>sal 𖹭</sub></em></a>ㅤ
-<a href="https://github.com/fleshsomnia"><em><sub>sirgil 𖹭</sub></em></a>
+<a href="https://github.com/ANTlHERO"><em><sub>tams 𖹭</sub></em></a>
 </p>
 
 </details>
